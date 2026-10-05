@@ -1,44 +1,44 @@
-# 👋 Hi there, I'm Polma Tambunan
+# 👋 Hi, I'm Polma Tambunan
 
-🚀 **Software Engineer | in Fintech since 2018 | Runner on a Mission**
+🚀 **Software Engineer | Fintech since 2018 | Runner on a Mission**
 
 ---
 
 ## 💻 About Me
 
-I'm a software engineer with years of experience building backend systems, APIs, and scalable solutions—primarily in the fintech space since 2018. My core strengths lie in:
+I'm a software engineer with 8+ years of experience building backend systems and APIs, mostly in fintech. I enjoy turning complex problems into simple, reliable systems that scale and are easy to maintain.
+
+**Core stack**
 
 - TypeScript, Node.js, and Go
-- SQL & NoSQL (PostgreSQL, MongoDB)
-- Docker & Kubernetes
-- Distributed Tracing, Monitoring, and Logging
-- CI/CD pipelines & GitOps with ArgoCD
-
-I enjoy turning complex problems into simple, reliable systems that scale well and are easy to maintain.
-
----
-
-## 🏃‍♂️ Outside the Code
-
-When I'm not coding, you’ll find me **running by Lake Toba**, chasing my personal goal of logging 1000+ km/year on foot. Running teaches me focus, discipline, and endurance—all things that help me write better code, too.
+- PostgreSQL and MongoDB
+- Docker and Kubernetes
+- Distributed tracing, monitoring, and logging
+- CI/CD and GitOps with ArgoCD
 
 ---
 
 ## 📌 Current Focus
 
 - 🧪 Building a multi-company employee loan system
-- 🧰 Improving observability across services with OpenTelemetry & Prometheus
+- 🧰 Improving observability across services with OpenTelemetry and Prometheus
 - 📦 Exploring Go for high-performance microservices
-- 🌐 Maintaining my [polmatambunan.my.id](https://yourwebsite.com](https://www.polmatambunan.my.id/)) — built with Vite, Tailwind, and love
+- 🌐 Maintaining my [personal website](https://www.polmatambunan.my.id/), built with Vite and Tailwind
+
+---
+
+## 🏃‍♂️ Outside the Code
+
+When I'm not coding, I'm running by Lake Toba, working toward 1,000+ km a year on foot. Running teaches me focus, discipline, and endurance, which help me write better code too.
 
 ---
 
 ## 📫 Let's Connect
 
-- Personal Website: [polmatambunan.my.id](https://yourwebsite.com](https://www.polmatambunan.my.id/))
-- LinkedIn: [linkedin.com/in/polmatambunan](https://linkedin.com/in/polmatambunan](https://www.linkedin.com/in/polma-tambunan/))
-- Strava: [strava.com/athletes/yourprofile](https://www.strava.com/athletes/38682026)
+- 🌍 Website: [polmatambunan.my.id](https://www.polmatambunan.my.id/)
+- 💼 LinkedIn: [linkedin.com/in/polma-tambunan](https://www.linkedin.com/in/polma-tambunan/)
+- 🏃 Strava: [strava.com/athletes/38682026](https://www.strava.com/athletes/38682026)
 
 ---
 
-_“Thoughtful Engineering. Intentional Running.”_
+_"Thoughtful Engineering. Intentional Running."_
